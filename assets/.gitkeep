@@ -1,0 +1,10 @@
+# Placeholder for assets
+# You can replace these with your actual app icons and images
+
+## Required Assets:
+- icon.png (1024x1024) - App icon
+- splash.png (1284x2778) - Splash screen
+- adaptive-icon.png (1024x1024) - Android adaptive icon
+- favicon.png (48x48) - Web favicon
+
+For now, Expo will generate default assets during build.
